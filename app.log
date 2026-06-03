@@ -1,0 +1,7 @@
+2024-01-15 10:03:22 ERROR Database connection timeout
+2024-01-15 10:04:01 INFO Server started successfully
+2024-01-15 10:05:00 WARNING High memory usage detected
+{"timestamp": "2024-01-15 10:06:12", "level": "ERROR", "message": "Failed to write to disk"}
+{"timestamp": "2024-01-15 10:07:00", "level": "INFO", "message": "User login"}
+This is a completely broken line that should be skipped!
+2024-01-15 10:08:15 ERROR Another database error

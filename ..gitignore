@@ -1,0 +1,13 @@
+# # Python cache files
+# __pycache__/
+# *.pyc
+
+# # Virtual environments
+# venv/
+# env/
+
+# # Mac system files (if you use a Mac)
+# .DS_Store
+
+# # Exported CSVs from our tool (we don't want to push generated data)
+# *.csv
