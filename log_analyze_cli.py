@@ -107,10 +107,10 @@ def process_log_file(file_path: str, filter_level: str = None, start_time: str =
             print(f"Failed to write CSV: {e}")
 
 def main():
-    parser = argparse.ArgumentParser(description="Analyze plain text and JSON log files.")
+    parser = argparse.ArgumentParser(description="Analyze plain text and JSON log files")
     parser.add_argument("-file", required=True, help="Path to the log file")
     
-    parser.add_argument("--level", help="Filter by log level (e.g., ERROR)")
+    parser.add_argument("--level", help="Filter by log level (ERROR)")
     parser.add_argument("--from", dest="start_time", help="Start time (YYYY-MM-DD HH:MM)")
     parser.add_argument("--to", dest="end_time", help="End time (YYYY-MM-DD HH:MM)")
     parser.add_argument("-export", dest="export_path", help="Path to export CSV summary")
